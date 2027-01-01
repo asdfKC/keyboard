@@ -33,3 +33,10 @@ I added a rotary encoder and a OLED screen.
 Footprints added.
 ![alt text](images/image-3.png)
 
+PCB finished!!!!!
+![](images/image-5.png)
+
+Instead of placing the diodes, I tried a script. It messed me up a bit but it eventually worked. I used online measurements to get  the exact placements. Wiring this was a lot of fun. It felt like a maze. 
+![](images/image-6.png)
+
+Now I'm going to start making gerber files and customizing it to make it Arch themed, I need to get the swithes so I can see them in the 3d view.
