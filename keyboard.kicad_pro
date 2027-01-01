@@ -70,7 +70,20 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|305868000|272697500|c01e554e-85b6-42a8-9275-46946f664bf8|9daafb71-6fd6-4435-b0dd-0ad67f146f92|F.Cu",
+          ""
+        ],
+        [
+          "unconnected_items|318553750|298873750|F.Cu|4|2baeff5d-a851-45dd-9aa0-78f0b1c0ff33|b88eee37-476b-436a-a244-3c4681d3ffc3",
+          ""
+        ],
+        [
+          "unconnected_items|318553750|298873750|F.Cu|4|2baeff5d-a851-45dd-9aa0-78f0b1c0ff33|c01e554e-85b6-42a8-9275-46946f664bf8",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },

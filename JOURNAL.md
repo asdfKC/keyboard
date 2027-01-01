@@ -40,3 +40,6 @@ Instead of placing the diodes, I tried a script. It messed me up a bit but it ev
 ![](images/image-6.png)
 
 Now I'm going to start making gerber files and customizing it to make it Arch themed, I need to get the swithes so I can see them in the 3d view.
+
+I added the stabilzers and the Keycaps!
+![](images/image-7.png)
