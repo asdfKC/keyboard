@@ -31,3 +31,5 @@ I added a rotary encoder and a OLED screen.
 ![](images/image-2.png)
 
 Footprints added.
+![alt text](images/image-3.png)
+
