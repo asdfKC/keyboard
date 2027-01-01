@@ -24,3 +24,7 @@ Started at like 10:45 PM and going till around 12 for new years. I am working on
 ![alt text](images/image-1.png)
 
 **Total time spent 1h 10m**
+
+# January 1st: Third Day:
+
+I added a rotary encoder and a OLED screen.
