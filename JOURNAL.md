@@ -30,3 +30,4 @@ Started at like 10:45 PM and going till around 12 for new years. I am working on
 I added a rotary encoder and a OLED screen.
 ![](images/image-2.png)
 
+Footprints added.
