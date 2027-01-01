@@ -47,3 +47,8 @@ I added the stabilzers and the Keycaps!
 
 I decided too add some silk screen text!
 ![alt text](images/image-8.png)
+After that I decided to align the 4 riight buttons.
+
+![alt text](images/image-9.png)
+
+
