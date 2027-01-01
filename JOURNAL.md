@@ -43,3 +43,7 @@ Now I'm going to start making gerber files and customizing it to make it Arch th
 
 I added the stabilzers and the Keycaps!
 ![](images/image-7.png)
+
+
+I decided too add some silk screen text!
+![alt text](images/image-8.png)
