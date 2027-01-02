@@ -51,4 +51,5 @@ After that I decided to align the 4 riight buttons.
 
 ![alt text](images/image-9.png)
 
+Later I realized I actually do have a spacebar model so I fixed that. 
 
