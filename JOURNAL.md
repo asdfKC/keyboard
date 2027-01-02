@@ -53,3 +53,11 @@ After that I decided to align the 4 riight buttons.
 
 Later I realized I actually do have a spacebar model so I fixed that. 
 
+I am adding RGB :o
+
+**Total Time Spent 4.5 hours**
+
+# January 2nd: Fourth Day:
+
+I finished the underglow kind of-
+![alt text](images/image-10.png)
