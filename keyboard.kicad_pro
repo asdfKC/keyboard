@@ -535,7 +535,7 @@
       "netlist": "",
       "plot": "Gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "keyboard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

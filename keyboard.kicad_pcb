@@ -10786,7 +10786,7 @@
 			(at 0 3.175 0)
 			(layer "Dwgs.User")
 			(hide yes)
-			(uuid "d2434394-2f99-4a56-9d6d-ab5e2f859009")
+			(uuid "4b7e8520-fb73-419a-80c0-185df95daa91")
 			(effects
 				(font
 					(size 1 1)
@@ -10797,7 +10797,7 @@
 		(property "Value" "SW_Push"
 			(at 0 -3 0)
 			(layer "F.Fab")
-			(uuid "aec5927a-dcfd-4b69-b379-a4cac6069485")
+			(uuid "04c713f7-5d25-4aa1-bdec-d75f070365f1")
 			(effects
 				(font
 					(size 1 1)
@@ -10809,7 +10809,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a38695fb-27da-4d1b-8ffb-ed1145bd5cf6")
+			(uuid "0866cb5d-4094-4a98-a33f-e76dbea1e598")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10820,7 +10820,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7be1f5de-0d6f-4630-9837-c38b1e5fea33")
+			(uuid "a5a9c03c-5670-4585-8446-4caf0e851e22")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12579,15 +12579,15 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
-		(model "/home/kushcool/dsa-keycap/DSA 2.75u.step"
+		(model "/home/kushcool/dsa-keycap/spacebars/DSA Spacebar 6.25u (50mm spacing).step"
 			(offset
 				(xyz 0 0 10)
 			)
 			(scale
-				(xyz 2.272727273 1 1)
+				(xyz 1 1 1)
 			)
 			(rotate
 				(xyz -90 -0 -0)
